@@ -1,0 +1,10 @@
+# Artistic Style 3.6: astyle --options=.astylerc src/*
+--style=attach
+--indent=spaces=2
+--keep-one-line-statements
+--keep-one-line-blocks
+--indent-preproc-define
+--pad-header
+--align-pointer=name
+--max-code-length=160
+--suffix=none

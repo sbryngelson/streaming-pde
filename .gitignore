@@ -1,0 +1,5 @@
+bin/
+third_party/zfp-src/
+third_party/zfp-build/
+third_party/zfp-install/
+__pycache__/
